@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Свадебный ведущий | Ваш идеальный день</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+}
+
+body{
+
+font-family:Montserrat,sans-serif;
+background:#f7f2eb;
+color:#3d2c22;
+overflow-x:hidden;
+
+}
+
+:root{
+
+--brown:#6B4F3A;
+--dark:#2d2018;
+--light:#fffaf5;
+--cream:#f6eee5;
+--gold:#b89063;
+--shadow:0 20px 60px rgba(0,0,0,.15);
+
+}
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:var(--brown);
+border-radius:20px;
+}
+
+header{
+
+position:fixed;
+top:0;
+left:0;
+width:100%;
+z-index:1000;
+
+background:rgba(255,250,245,.82);
+backdrop-filter:blur(18px);
+
+box-shadow:0 2px 20px rgba(0,0,0,.08);
+
+}
+
+.container{
+
+width:90%;
+max-width:1300px;
+margin:auto;
+
+}
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 0;
+
+}
+
+.logo{
+
+font-size:32px;
+font-family:'Playfair Display',serif;
+font-weight:700;
+color:var(--brown);
+
+}
+
+.logo span{
+
+color:var(--gold);
+
+}
+
+.menu{
+
+display:flex;
+gap:45px;
+
+}
+
+.menu a{
+
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.35s;
+
+position:relative;
+
+}
+
+.menu a:after{
+
+content:"";
+
+position:absolute;
+left:0;
+bottom:-8px;
+
+height:2px;
+width:0;
+
+background:var(--gold);
+
+transition:.4s;
+
+}
+
+.menu a:hover{
+
+color:var(--brown);
+
+}
+
+.menu a:hover:after{
+
+width:100%;
+
+}
+
+.btn{
+
+padding:15px 34px;
+
+background:linear-gradient(135deg,#7d5b45,#b89063);
+
+border-radius:100px;
+
+color:white;
+text-decoration:none;
+
+font-weight:600;
+
+transition:.35s;
+
+box-shadow:var(--shadow);
+
+display:inline-block;
+
+}
+
+.btn:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 25px 60px rgba(0,0,0,.2);
+
+}
+
+.hero{
+
+height:100vh;
+
+display:flex;
+align-items:center;
+
+position:relative;
+
+overflow:hidden;
+
+background:
+linear-gradient(rgba(30,20,10,.45),rgba(30,20,10,.55)),
+url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1900&q=80");
+
+background-size:cover;
+background-position:center;
+
+}
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+width:700px;
+height:700px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.05);
+
+right:-250px;
+top:-250px;
+
+filter:blur(20px);
+
+}
+
+.hero::after{
+
+content:"";
+
+position:absolute;
+
+width:500px;
+height:500px;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.05);
+
+left:-180px;
+bottom:-180px;
+
+filter:blur(30px);
+
+}
+
+.hero-content{
+
+position:relative;
+z-index:5;
+max-width:700px;
+color:white;
+
+}
+
+.hero h1{
+
+font-family:'Playfair Display',serif;
+font-size:78px;
+line-height:1.1;
+
+margin-bottom:30px;
+
+}
+
+.hero h1 span{
+
+color:#e9c49b;
+
+}
+
+.hero p{
+
+font-size:22px;
+line-height:1.8;
+
+margin-bottom:45px;
+
+max-width:650px;
+
+}
+
+.stats{
+
+display:flex;
+gap:60px;
+
+margin-top:70px;
+
+}
+
+.stat h2{
+
+font-size:42px;
+font-family:'Playfair Display',serif;
+
+}
+
+.stat p{
+
+font-size:15px;
+opacity:.9;
+margin-top:8px;
+
+}
+
+section{
+
+padding:120px 0;
+
+}
+
+.title{
+
+font-size:52px;
+font-family:'Playfair Display',serif;
+
+text-align:center;
+
+margin-bottom:20px;
+
+}
+
+.subtitle{
+
+max-width:750px;
+margin:auto;
+text-align:center;
+line-height:1.9;
+color:#777;
+
+margin-bottom:70px;
+
+}
+
+.about{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+gap:80px;
+
+align-items:center;
+
+}
+
+.about img{
+
+width:100%;
+border-radius:30px;
+
+box-shadow:var(--shadow);
+
+transition:.6s;
+
+}
+
+.about img:hover{
+
+transform:scale(1.03);
+
+}
+
+.card{
+
+background:white;
+
+padding:45px;
+
+border-radius:25px;
+
+box-shadow:var(--shadow);
+
+transition:.45s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card h3{
+
+font-size:34px;
+
+font-family:'Playfair Display',serif;
+
+margin-bottom:25px;
+
+}
+
+.card p{
+
+line-height:2;
+
+color:#666;
+
+margin-bottom:25px;
+
+}
+
+.features{
+
+display:grid;
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+margin-top:25px;
+
+}
+
+.feature{
+
+padding:18px;
+
+border-radius:15px;
+
+background:#faf5ef;
+
+font-weight:500;
+
+transition:.35s;
+
+}
+
+.feature:hover{
+
+background:var(--brown);
+
+color:white;
+
+transform:translateY(-5px);
+
+}
+
+@media(max-width:992px){
+
+.hero h1{
+
+font-size:52px;
+
+}
+
+.about{
+
+grid-template-columns:1fr;
+
+}
+
+.menu{
+
+display:none;
+
+}
+
+.stats{
+
+flex-wrap:wrap;
+
+gap:25px;
+
+}
+
+}
+
+@media(max-width:600px){
+
+.hero{
+
+text-align:center;
+
+}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:18px;
+
+}
+
+.logo{
+
+font-size:26px;
+
+}
+
+.title{
+
+font-size:38px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="container">
+
+<nav>
+
+<div class="logo">
+
+Nikita<span>.</span>
+
+</div>
+
+<div class="menu">
+
+<a href="#about">Обо мне</a>
+<a href="#portfolio">Портфолио</a>
+<a href="#reviews">Отзывы</a>
+<a href="#contacts">Контакты</a>
+
+</div>
+
+<a href="#contacts" class="btn">
+
+Связаться
+
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+<section class="hero">
+
+<div class="container">
+
+<div class="hero-content">
+
+<h1>
+
+Ваш праздник —
+<span>история, которую будут вспоминать.</span>
+
+</h1>
+
+<p>
+
+Современное ведение свадеб без пошлых конкурсов.
+Живые эмоции, стильный юмор, искренность и атмосфера,
+которая объединяет гостей.
+
+</p>
+
+<a href="#contacts" class="btn">
+
+Обсудить свадьбу
+
+</a>
+
+<div class="stats">
+
+<div class="stat">
+
+<h2>100%</h2>
+
+<p>Индивидуальный сценарий</p>
+
+</div>
+
+<div class="stat">
+
+<h2>∞</h2>
+
+<p>Искренних эмоций</p>
+
+</div>
+
+<div class="stat">
+
+<h2>24/7</h2>
+
+<p>Поддержка молодожёнов</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<div class="container">
+
+<h2 class="title">
+
+Почему именно я?
+
+</h2>
+
+<p class="subtitle">
+
+Каждая свадьба — это не шаблонный сценарий, а история двух людей.
+Моя задача — сделать так, чтобы этот день ощущался лёгким, стильным и по-настоящему вашим.
+
+</p>
+
+<div class="about">
+
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1200&q=80" alt="Ведущий">
+
+<div class="card">
+
+<h3>
+
+Создаю эмоции, а не просто веду программу
+
+</h3>
+
+<p>
+
+Современное ведение без устаревших конкурсов. Только живое общение,
+тонкий юмор, красивые интерактивы и комфорт для каждого гостя.
+
+</p>
+
+<div class="features">
+
+<div class="feature">✔ Индивидуальный сценарий</div>
+<div class="feature">✔ Современный стиль</div>
+<div class="feature">✔ Работа с любым количеством гостей</div>
+<div class="feature">✔ Полная подготовка мероприятия</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- Продолжение следует -->
+
+<section id="portfolio">
+
+    <div class="container">
+    
+    <h2 class="title">
+    Моменты, которые остаются навсегда
+    </h2>
+    
+    <p class="subtitle">
+    Каждая свадьба — уникальная история. Здесь лишь малая часть тех эмоций, которые удалось сохранить.
+    </p>
+    
+    <div class="gallery">
+    
+    <div class="photo">
+    <img src="https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=900&q=80">
+    <div class="overlay">
+    <h3>Роман & Анна</h3>
+    <p>Летняя свадьба</p>
+    </div>
+    </div>
+    
+    <div class="photo">
+    <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80">
+    <div class="overlay">
+    <h3>Алексей & Мария</h3>
+    <p>Загородная церемония</p>
+    </div>
+    </div>
+    
+    <div class="photo">
+    <img src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=900&q=80">
+    <div class="overlay">
+    <h3>Максим & Дарья</h3>
+    <p>Современная классика</p>
+    </div>
+    </div>
+    
+    <div class="photo">
+    <img src="https://images.unsplash.com/photo-1513278974582-3e1b4a4fa21d?auto=format&fit=crop&w=900&q=80">
+    <div class="overlay">
+    <h3>Игорь & Виктория</h3>
+    <p>Камерная свадьба</p>
+    </div>
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <section class="advantages">
+    
+    <div class="container">
+    
+    <h2 class="title">
+    Что получает каждая пара
+    </h2>
+    
+    <div class="cards">
+    
+    <div class="adv">
+    
+    <div class="icon">🎤</div>
+    
+    <h3>Авторский сценарий</h3>
+    
+    <p>
+    Никаких шаблонов. Программа создаётся специально под вашу историю любви.
+    </p>
+    
+    </div>
+    
+    <div class="adv">
+    
+    <div class="icon">😂</div>
+    
+    <h3>Современный юмор</h3>
+    
+    <p>
+    Лёгкая атмосфера без кринжа, переодеваний и конкурсов из прошлого.
+    </p>
+    
+    </div>
+    
+    <div class="adv">
+    
+    <div class="icon">❤️</div>
+    
+    <h3>Искренние эмоции</h3>
+    
+    <p>
+    Каждый момент создаётся так, чтобы его хотелось вспоминать спустя годы.
+    </p>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <section id="reviews">
+    
+    <div class="container">
+    
+    <h2 class="title">
+    
+    Отзывы
+    
+    </h2>
+    
+    <div class="reviews">
+    
+    <div class="review">
+    
+    ★★★★★
+    
+    <p>
+    
+    "Мы даже не заметили, как пролетел весь вечер.
+    Гости до сих пор вспоминают атмосферу."
+    
+    </p>
+    
+    <b>
+    
+    Мария и Кирилл
+    
+    </b>
+    
+    </div>
+    
+    <div class="review">
+    
+    ★★★★★
+    
+    <p>
+    
+    "Настолько современного ведущего мы не ожидали.
+    Без единого неловкого момента."
+    
+    </p>
+    
+    <b>
+    
+    Алина и Сергей
+    
+    </b>
+    
+    </div>
+    
+    <div class="review">
+    
+    ★★★★★
+    
+    <p>
+    
+    "Каждый гость сказал, что это лучшая свадьба, где он был."
+    
+    </p>
+    
+    <b>
+    
+    Дарья и Павел
+    
+    </b>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <section id="contacts">
+    
+    <div class="container">
+    
+    <h2 class="title">
+    
+    Давайте познакомимся
+    
+    </h2>
+    
+    <p class="subtitle">
+    
+    Расскажите о вашей свадьбе —
+    вместе создадим день, который невозможно забыть.
+    
+    </p>
+    
+    <div class="contact-box">
+    
+    <div>
+    
+    <h3>Контакты</h3>
+    
+    <br>
+    
+    <p>📱 +7 (999) 123-45-67</p>
+    
+    <p>✉ hello@nikita.ru</p>
+    
+    <p>📍 Калининград</p>
+    
+    <p>🕘 Ежедневно с 09:00 до 21:00</p>
+    
+    </div>
+    
+    <div>
+    
+    <form>
+    
+    <input type="text" placeholder="Ваше имя">
+    
+    <input type="tel" placeholder="Телефон">
+    
+    <textarea placeholder="Расскажите немного о вашей свадьбе"></textarea>
+    
+    <button class="btn">
+    
+    Отправить заявку
+    
+    </button>
+    
+    </form>
+    
+    </div>
+    
+    </div>
+    
+    </div>
+    
+    </section>
+    
+    
+    
+    <footer>
+    
+    <div class="container">
+    
+    <p>
+    
+    © 2026 Nikita Wedding Host
+    
+    </p>
+    
+    </div>
+    
+    </footer>
+    
+    
+    
+    <style>
+    
+    .gallery{
+    
+    display:grid;
+    
+    grid-template-columns:repeat(2,1fr);
+    
+    gap:30px;
+    
+    }
+    
+    .photo{
+    
+    position:relative;
+    
+    overflow:hidden;
+    
+    border-radius:25px;
+    
+    height:380px;
+    
+    cursor:pointer;
+    
+    box-shadow:var(--shadow);
+    
+    }
+    
+    .photo img{
+    
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    
+    transition:.8s;
+    
+    }
+    
+    .photo:hover img{
+    
+    transform:scale(1.12);
+    
+    }
+    
+    .overlay{
+    
+    position:absolute;
+    
+    bottom:0;
+    
+    width:100%;
+    
+    padding:35px;
+    
+    background:linear-gradient(transparent,rgba(0,0,0,.75));
+    
+    color:white;
+    
+    }
+    
+    .cards{
+    
+    display:grid;
+    
+    grid-template-columns:repeat(3,1fr);
+    
+    gap:35px;
+    
+    }
+    
+    .adv{
+    
+    background:white;
+    
+    padding:40px;
+    
+    border-radius:25px;
+    
+    text-align:center;
+    
+    box-shadow:var(--shadow);
+    
+    transition:.4s;
+    
+    }
+    
+    .adv:hover{
+    
+    transform:translateY(-12px);
+    
+    }
+    
+    .icon{
+    
+    font-size:48px;
+    
+    margin-bottom:20px;
+    
+    }
+    
+    .reviews{
+    
+    display:grid;
+    
+    grid-template-columns:repeat(3,1fr);
+    
+    gap:30px;
+    
+    }
+    
+    .review{
+    
+    background:white;
+    
+    padding:35px;
+    
+    border-radius:20px;
+    
+    box-shadow:var(--shadow);
+    
+    line-height:1.8;
+    
+    transition:.4s;
+    
+    }
+    
+    .review:hover{
+    
+    transform:translateY(-10px);
+    
+    }
+    
+    .contact-box{
+    
+    display:grid;
+    
+    grid-template-columns:1fr 1fr;
+    
+    gap:60px;
+    
+    background:white;
+    
+    padding:60px;
+    
+    border-radius:30px;
+    
+    box-shadow:var(--shadow);
+    
+    }
+    
+    input,
+    textarea{
+    
+    width:100%;
+    
+    padding:18px;
+    
+    margin-bottom:20px;
+    
+    border:1px solid #ddd;
+    
+    border-radius:15px;
+    
+    font-size:16px;
+    
+    font-family:inherit;
+    
+    }
+    
+    textarea{
+    
+    height:170px;
+    
+    resize:none;
+    
+    }
+    
+    footer{
+    
+    background:#2d2018;
+    
+    color:white;
+    
+    text-align:center;
+    
+    padding:40px;
+    
+    margin-top:100px;
+    
+    }
+    
+    @media(max-width:900px){
+    
+    .gallery,
+    .cards,
+    .reviews,
+    .contact-box{
+    
+    grid-template-columns:1fr;
+    
+    }
+    
+    .photo{
+    
+    height:300px;
+    
+    }
+    
+    }
+    
+    </style>
+    
+    <script>
+    
+    const observer=new IntersectionObserver((entries)=>{
+    
+    entries.forEach(entry=>{
+    
+    if(entry.isIntersecting){
+    
+    entry.target.animate([
+    
+    {opacity:0,transform:'translateY(60px)'},
+    
+    {opacity:1,transform:'translateY(0)'}
+    
+    ],{
+    
+    duration:800,
+    
+    fill:'forwards'
+    
+    });
+    
+    }
+    
+    });
+    
+    });
+    
+    document.querySelectorAll("section,.adv,.review,.photo").forEach(el=>observer.observe(el));
+    
+    </script>
+</body>
+</html>
